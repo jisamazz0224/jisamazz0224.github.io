@@ -1102,7 +1102,7 @@ function vTrim(id,i){
   apply();
 }
 /* 프로모션 */
-const PICKS = [["c-class","C 200 AMG Line",26],["e-class","E 200 EXCLUSIVE",27],["e-class","E 200 AMG Line",27],["e-class","E 300 4MATIC EXCLUSIVE",27],["glc","GLC 300 4MATIC AMG Line",27],["gla","GLA 250 4MATIC AMG Line",26],["glb","GLB 250 4MATIC",26],["amg-glb","Mercedes-AMG GLB 35 4MATIC",26],["gle","GLE 450 4MATIC",26],["gle-coupe","GLE 450 4MATIC Coupé AMG Line",26]];
+const PICKS = [["c-class","C 200 AMG Line",26],["e-class","E 200 EXCLUSIVE",27],["e-class","E 200 AMG Line",27],["e-class","E 300 4MATIC EXCLUSIVE",27],["e-class","E 300 4MATIC AMG Line",27],["glc","GLC 300 4MATIC AMG Line",27],["gla","GLA 250 4MATIC AMG Line",26],["glb","GLB 250 4MATIC",26],["amg-glb","Mercedes-AMG GLB 35 4MATIC",26],["gle","GLE 450 4MATIC",26],["gle-coupe","GLE 450 4MATIC Coupé AMG Line",26]];
 function vPromo(){
   show("promo"); crumb([["이달의 프로모션"]]);
   document.getElementById("promoGrid").innerHTML=PICKS.map(([mid,tn,y])=>{ const m=M.find(x=>x.id===mid); const i=m.trims.findIndex(x=>x.n===tn&&x.y===y); const t=m.trims[i]; const mx=maxOf(t); const est=typeof t.p==="number"?Math.round(t.p*(1-mx/100)):null;
